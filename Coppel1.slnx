@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="2521f411-0e71-46c0-86c2-fc5400b96c4a" />
+  <Project Path="Coppel1/Coppel1.csproj" Id="c3008768-3746-441f-aaa4-e4d7e0db9992" />
+</Solution>

@@ -1,0 +1,10 @@
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\bin\Debug\Coppel1.exe.config
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\bin\Debug\Coppel1.exe
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\bin\Debug\Coppel1.pdb
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\obj\Debug\Coppel1.csproj.AssemblyReference.cache
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\obj\Debug\Coppel1.Properties.Resources.resources
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\obj\Debug\Coppel1.csproj.GenerateResource.cache
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\obj\Debug\Coppel1.csproj.CoreCompileInputs.cache
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\obj\Debug\Coppel1.exe
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\obj\Debug\Coppel1.pdb
+C:\Users\alang\OneDrive\Desktop\IDS\15-LP2\Coppel1\Coppel1\obj\Debug\Coppel1.Form1.resources
